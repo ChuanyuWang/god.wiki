@@ -43,6 +43,7 @@ Welcome to the god wiki!
 ||<<<|day-chief-result|
 ||<<<|day-result|
 ||<<<|day-speech|
+|suicide|>>>||
 |start vote(host)|>>>||
 |vote|>>>||
 ||<<<|day-vote-result|
