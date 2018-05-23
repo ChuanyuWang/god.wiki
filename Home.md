@@ -32,7 +32,6 @@ Welcome to the god wiki!
 |seer act|>>>||
 ||<<<|night-seer-end|
 ||<<<|night-hunter|
-|hunter act|>>>||
 ||<<<|night-hunter-end|
 ||<<<|day|
 ||<<<|day-chief|
@@ -47,5 +46,6 @@ Welcome to the god wiki!
 |start vote(host)|>>>||
 |vote|>>>||
 ||<<<|day-vote-result|
+|hunter shoot|>>>||
 ||<<<|day-last-word|
 |end day(host)|>>>||
