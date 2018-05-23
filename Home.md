@@ -43,7 +43,7 @@ Welcome to the god wiki!
 ||<<<|day-chief-result|
 ||<<<|day-result|
 ||<<<|day-speech|
-|start vote(host)|||
+|start vote(host)|>>>||
 |vote|>>>||
 ||<<<|day-vote-result|
 ||<<<|day-last-word|
