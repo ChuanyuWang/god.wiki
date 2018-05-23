@@ -49,5 +49,6 @@ Welcome to the god wiki!
 ||<<<|day-vote-result|
 ||<<<|day-pk-speech|
 |hunter shoot|>>>||
+||<<<|hunter-kill|
 ||<<<|day-last-word|
 |end day(host)|>>>||
