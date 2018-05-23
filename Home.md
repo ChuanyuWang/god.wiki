@@ -11,10 +11,14 @@ Welcome to the god wiki!
 |||night|
 |||night-thief|
 |thief act|||
+|||night-thief-end|
 |||night-cupid|
 |cupid act|||
+|||night-cupid-end|
 |||night-cupid-check-role|
 |||night-cupid-close-eye|
+|||night-couple|
+|||night-couple-end|
 |||night-guard|
 |guard act|||
 |||night-guard-end|
