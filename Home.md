@@ -2,7 +2,7 @@ Welcome to the god wiki!
 
 ### Event List
 
-|Client emit event|<->|Server emit event|
+|Client emit event|<->|Next value of Server 'update' event|
 |-:|:-:|:-|
 |||sit down|
 |sit|||
@@ -10,17 +10,37 @@ Welcome to the god wiki!
 |||check role|
 |||night|
 |||night-thief|
+|thief act|||
 |||night-cupid|
+|cupid act|||
+|||night-cupid-check-role|
+|||night-cupid-close-eye|
 |||night-guard|
+|guard act|||
+|||night-guard-end|
 |||night-werewolf|
+|werewolf act|||
+|||night-werewolf-end|
 |||night-witch|
+|witch act|||
+|||night-witch-end|
 |||night-seer|
+|seer act|||
+|||night-seer-end|
 |||night-hunter|
+|hunter act|||
+|||night-hunter-end|
 |||day|
 |||day-chief|
-|||day-chief-vote|
+|elect chief|||
+|||day-chief-speech|
+|start chief vote(host)|||
+|vote chief|||
+|||day-chief-result|
 |||day-result|
-|||day-liberate|
-|||day-vote|
+|||day-speech|
+|start vote(host)|||
+|vote|||
 |||day-vote-result|
 |||day-last-word|
+|end day(host)|||
