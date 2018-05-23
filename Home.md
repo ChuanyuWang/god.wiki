@@ -40,6 +40,7 @@ Welcome to the god wiki!
 |start chief vote(host)|>>>||
 |vote chief|>>>||
 ||<<<|day-chief-result|
+||<<<|day-chief-pk-speech|
 ||<<<|day-result|
 ||<<<|day-speech|
 |suicide|>>>||
