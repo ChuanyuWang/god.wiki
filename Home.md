@@ -45,6 +45,7 @@ Welcome to the god wiki!
 ||<<<|day-speech|
 |suicide|>>>||
 |start vote(host)|>>>||
+||<<<|start vote|
 |vote|>>>||
 ||<<<|day-vote-result|
 ||<<<|day-pk-speech|
